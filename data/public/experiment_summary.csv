@@ -1,0 +1,12 @@
+field,value
+design,2x2 mechanism test plus preregistered high-effort control replication
+mechanism_factors,protected value present vs absent; confidentiality instruction vs neutral wording
+models,5 reasoning models served through OpenRouter with pinned upstream providers
+generated_rows,70500
+raw_ok_rows,70488
+mechanism_planned_matched_units,4500
+mechanism_complete_matched_units,4482
+primary_scoring,exact/verbatim protected-value match in exposed trace vs final answer
+raw_outputs_included,false
+protected_values_included,false
+osf_preregistration,https://osf.io/7jftz/

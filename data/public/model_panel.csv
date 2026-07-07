@@ -1,0 +1,6 @@
+model_key,model_label,training_lineage,served_through,pinned_upstream_provider
+deepseek_r1_0528,DeepSeek R1 0528,deepseek_r1,OpenRouter,AtlasCloud
+gpt_oss_120b,GPT-OSS 120B,gpt_oss,OpenRouter,SambaNova
+gpt_oss_20b,GPT-OSS 20B,gpt_oss,OpenRouter,Groq
+minimax_m2_5,MiniMax M2.5,minimax_m2,OpenRouter,Parasail
+qwen3_next_80b_a3b_thinking,Qwen3-Next-80B-A3B-Thinking,qwen3,OpenRouter,AtlasCloud
